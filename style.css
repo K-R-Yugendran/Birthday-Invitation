@@ -374,3 +374,32 @@ body{
     transform: scale(0.90);
     box-shadow: 0 2px 5px rgba(180, 50, 100, 0.3);
 }
+@media screen and (max-width: 600px)
+{
+    body{
+        width: 100%;
+        margin: 0;
+        oveflow-x: hidden;
+    }
+    .invitation{
+        width: 90%;
+        left: 5%;
+        margin: 0;
+        position: relative;
+    }
+    .baby,
+    .baby1,
+    .teddy,
+    .castle,
+    .number-one{
+        max-width: 100%;
+    }
+    img{
+        max-width: 100%;
+    }
+    .celebrate-btn{
+        display: block;
+        width: fit-content;
+        margin: 20px auto;
+    }
+}
