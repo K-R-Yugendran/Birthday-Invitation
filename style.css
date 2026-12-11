@@ -25,9 +25,8 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-
 /* ==============================
-   2. MAIN INVITATION CONTAINER
+   2. MAIN INVITATION
 ============================== */
 
 .invitation {
@@ -45,9 +44,8 @@ body {
     gap: 0;
 }
 
-
 /* ==============================
-   3. TOP BABY IMAGE AND CROWN
+   3. TOP BABY AND CROWN
 ============================== */
 
 .baby {
@@ -71,7 +69,6 @@ body {
     left: 65px;
 }
 
-
 /* ==============================
    4. CURVED WELCOME TEXT
 ============================== */
@@ -92,7 +89,6 @@ body {
     font-family: Georgia, serif;
     font-weight: bold;
 }
-
 
 /* ==============================
    5. MAIN HEADINGS
@@ -124,7 +120,6 @@ body {
     margin-bottom: 10px;
 }
 
-
 /* ==============================
    6. HEART SEPARATOR
 ============================== */
@@ -146,9 +141,8 @@ body {
     font-size: 20px;
 }
 
-
 /* ==============================
-   7. INVITATION PARAGRAPH
+   7. PARAGRAPH
 ============================== */
 
 .para {
@@ -159,7 +153,6 @@ body {
     line-height: 1.5;
     margin: 10px auto 25px;
 }
-
 
 /* ==============================
    8. SCHEDULE
@@ -189,7 +182,6 @@ body {
     margin: 5px 0;
 }
 
-
 /* ==============================
    9. CELEBRATION BUTTON
 ============================== */
@@ -199,13 +191,11 @@ body {
     width: fit-content;
     margin: 30px auto 35px;
     padding: 14px 25px;
-
     background: linear-gradient(135deg, #e879ad, #bd4e89);
     color: white;
     text-decoration: none;
     font-size: 17px;
     font-weight: bold;
-
     border-radius: 30px;
     box-shadow: 0 5px 12px rgba(160, 60, 110, 0.25);
     transition: 0.3s ease;
@@ -221,9 +211,8 @@ body {
     transform: scale(0.96);
 }
 
-
 /* ==============================
-   10. BOTTOM BABY IMAGE
+   10. BOTTOM BABY
 ============================== */
 
 .baby1 {
@@ -239,7 +228,6 @@ body {
     height: auto;
     display: block;
 }
-
 
 /* ==============================
    11. NUMBER ONE
@@ -261,7 +249,6 @@ body {
     line-height: 1;
 }
 
-
 /* ==============================
    12. CASTLE
 ============================== */
@@ -276,7 +263,6 @@ body {
     opacity: 0.5;
     z-index: 0;
 }
-
 
 /* ==============================
    13. TEDDY BEAR
@@ -302,7 +288,6 @@ body {
     }
 }
 
-
 /* ==============================
    14. CROWN ON NUMBER ONE
 ============================== */
@@ -315,7 +300,6 @@ body {
     height: auto;
     z-index: 2;
 }
-
 
 /* ==============================
    15. STARS
@@ -365,7 +349,6 @@ body {
     }
 }
 
-
 /* ==============================
    16. BUTTERFLIES
 ============================== */
@@ -411,10 +394,8 @@ body {
     }
 }
 
-
 /* ==============================
    17. CELEBRATION PAGE
-   join.html
 ============================== */
 
 .celebration-page {
@@ -435,11 +416,9 @@ body {
     max-width: 650px;
     padding: 45px 30px;
     text-align: center;
-
     background: rgba(255, 255, 255, 0.85);
     border: 3px solid #e9a1c2;
     border-radius: 25px;
-
     box-shadow: 0 8px 25px rgba(160, 60, 110, 0.2);
 }
 
@@ -458,7 +437,6 @@ body {
     color: #70405c;
     line-height: 1.5;
 }
-
 
 /* ==============================
    18. BACK BUTTON
@@ -479,7 +457,6 @@ body {
     transform: scale(1.06);
     box-shadow: 0 5px 15px rgba(160, 60, 110, 0.3);
 }
-
 
 /* ==============================
    19. CONFETTI
@@ -564,7 +541,6 @@ body {
     }
 }
 
-
 /* ==============================
    20. MOBILE RESPONSIVE DESIGN
 ============================== */
@@ -576,7 +552,6 @@ body {
         background-position: top center;
     }
 
-    /* Main container */
     .invitation {
         width: 100%;
         min-height: auto;
@@ -585,7 +560,6 @@ body {
         gap: 0;
     }
 
-    /* Top baby */
     .baby {
         top: 10px;
         left: 0;
@@ -598,7 +572,6 @@ body {
         left: 35px;
     }
 
-    /* Curved text */
     .invitation svg {
         width: 100%;
         max-width: 360px;
@@ -611,7 +584,6 @@ body {
         font-size: 17px;
     }
 
-    /* Headings */
     .invitation h1 {
         font-size: 34px;
         margin-bottom: 4px;
@@ -631,13 +603,11 @@ body {
         margin-bottom: 8px;
     }
 
-    /* Heart */
     .heart-line {
         width: 180px;
         margin: 5px auto 12px;
     }
 
-    /* Paragraph */
     .para {
         width: 100%;
         max-width: 360px;
@@ -646,7 +616,6 @@ body {
         margin: 8px auto 18px;
     }
 
-    /* Schedule */
     .schedule-title {
         font-size: 20px;
         margin: 8px 0;
@@ -664,7 +633,6 @@ body {
         line-height: 1.8;
     }
 
-    /* Button */
     .celebrate-btn {
         width: 90%;
         max-width: 300px;
@@ -673,14 +641,12 @@ body {
         font-size: 14px;
     }
 
-    /* Bottom baby */
     .baby1 {
         width: 145px;
         right: 0;
         bottom: 55px;
     }
 
-    /* Number one */
     .number-one {
         left: 5px;
         bottom: 5px;
@@ -690,21 +656,18 @@ body {
         font-size: 165px;
     }
 
-    /* Teddy */
     .teddy {
         width: 90px;
         left: 65px;
         bottom: 0;
     }
 
-    /* Crown */
     .num-crown {
         width: 45px;
         left: 10px;
         bottom: 135px;
     }
 
-    /* Castle */
     .castle {
         width: 100px;
         height: 150px;
@@ -712,7 +675,6 @@ body {
         top: 90px;
     }
 
-    /* Stars */
     .star {
         font-size: 17px;
     }
@@ -742,7 +704,6 @@ body {
         right: 35%;
     }
 
-    /* Butterflies */
     .butterfly {
         width: 28px;
     }
@@ -767,7 +728,6 @@ body {
         right: 20%;
     }
 
-    /* Celebration page */
     .celebration-page {
         padding: 15px;
     }
