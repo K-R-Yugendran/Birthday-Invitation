@@ -16,12 +16,14 @@ html {
 body {
     width: 100%;
     min-height: 100vh;
-    position: relative;
     margin: 0;
+    position: relative;
+
     background-image: url("Frame.png");
     background-size: 100% 100%;
     background-repeat: no-repeat;
     background-position: top center;
+
     overflow-x: hidden;
 }
 
@@ -32,13 +34,17 @@ body {
 .invitation {
     position: relative;
     width: 70%;
+    max-width: 1100px;
+    min-height: 100vh;
+
     margin: 0 auto;
+    padding-bottom: 300px;
+
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
     gap: 0;
-    padding-bottom: 300px;
 }
 
 /* =====================================
@@ -46,9 +52,9 @@ body {
 ===================================== */
 
 .invitation svg {
+    display: block;
     width: 100%;
     height: 150px;
-    display: block;
     margin-top: -33px;
     margin-bottom: -76px;
 }
@@ -75,8 +81,10 @@ body {
 .invitation h1,
 .invitation h2,
 .invitation h3 {
+    width: 100%;
     margin: 2px 0;
     line-height: 1.2;
+    text-align: center;
 }
 
 .invitation h1 {
@@ -136,8 +144,8 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    margin: 5px auto;
-    width: 60%;
+    width: 90%;
+    margin: 12px auto;
 }
 
 .heart-line::before,
@@ -149,8 +157,7 @@ body {
 }
 
 .heart-line span {
-    color: #d6336c;
-    font-size: 20px;
+    font-size: 30px;
 }
 
 /* =====================================
@@ -160,40 +167,112 @@ body {
 .para {
     width: 100%;
     max-width: 750px;
-    margin: 15px auto;
-    padding: 0 8px;
-    line-height: 1.4;
-    font-weight: bold;
+    margin: 25px auto;
+    padding: 0 5px;
+
     font-size: 19px;
+    font-weight: bold;
+    line-height: 1.5;
+    text-align: center;
+
     overflow-wrap: break-word;
+    position: relative;
+    z-index: 4;
 }
 
 /* =====================================
-   SCHEDULE
+   SCHEDULE HEADING
 ===================================== */
 
 .schedule-title {
-    margin-top: 10px;
-    margin-bottom: 10px;
+    width: 100%;
+    margin: 20px auto 15px;
+
     color: #de4d05;
-    font-size: 22px;
+    font-size: 28px;
+    text-align: center;
+
+    position: relative;
+    z-index: 4;
 }
+
+/* =====================================
+   SCHEDULE BOX
+===================================== */
 
 .schedule {
     position: relative;
-    z-index: 2;
+    z-index: 4;
+
+    width: 75%;
+    max-width: 450px;
+
+    margin: 10px auto 20px;
+    padding: 15px 15px;
+
     border: 2px dashed #d95ed7;
     border-radius: 12px;
-    padding: 12px 20px;
-    width: 65%;
-    max-width: 450px;
-    margin: 10px auto;
+    text-align: center;
 }
 
 .schedule p {
+    width: 100%;
+    margin: 8px auto;
+
     font-size: 17px;
-    margin: 5px 0;
     line-height: 1.5;
+    text-align: center;
+
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   CELEBRATE BUTTON
+===================================== */
+
+.celebrate-btn {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+
+    margin: 30px auto 35px;
+    padding: 14px 25px;
+
+    position: relative;
+    z-index: 7;
+
+    background: linear-gradient(135deg, #d82b04, #fd420e);
+    color: white;
+    text-decoration: none;
+
+    border: 2px solid #f5b5ca;
+    border-radius: 40px;
+
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+
+    box-shadow: 0 5px 12px rgba(180,59,50,0.35);
+    animation: blink 1s infinite;
+}
+
+.celebrate-btn:hover {
+    background: linear-gradient(135deg, #c83f9d, #a92760);
+    box-shadow: 0 8px 18px rgba(243,3,31,0.5);
+}
+
+.celebrate-btn:active {
+    transform: scale(0.90);
+}
+
+@keyframes blink {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.4;
+    }
 }
 
 /* =====================================
@@ -204,8 +283,10 @@ body {
     position: absolute;
     top: 70px;
     right: -20px;
+
     width: 190px;
     height: 250px;
+
     opacity: 0.50;
     z-index: 1;
 }
@@ -218,8 +299,9 @@ body {
     position: absolute;
     left: 4%;
     bottom: 15px;
+
     width: 220px;
-    z-index: 4;
+    z-index: 5;
 }
 
 .baby > img:first-child {
@@ -229,16 +311,16 @@ body {
     transform: rotate(-5deg);
 }
 
-/* Crown on sitting baby's head */
-
 .baby .baby-crown {
     position: absolute;
+
     width: 75px;
     height: auto;
+
     top: -25px;
     left: 65px;
-    bottom: auto;
-    z-index: 5;
+
+    z-index: 6;
     transform: rotate(-4deg);
 }
 
@@ -250,13 +332,14 @@ body {
     position: absolute;
     right: 3%;
     bottom: 25px;
-    z-index: 4;
+
+    width: 200px;
+    z-index: 5;
 }
 
 .baby1 img {
-    position: static;
     display: block;
-    width: 200px;
+    width: 100%;
     height: auto;
 }
 
@@ -268,19 +351,21 @@ body {
     position: absolute;
     left: 10px;
     bottom: 10px;
-    z-index: 1;
+    z-index: 2;
 }
 
 .number-one span {
-    position: relative;
     display: block;
-    left: 0;
-    bottom: 0;
+
     font-size: 280px;
+    line-height: 1;
     font-weight: 600;
+
     color: #f5c400;
     opacity: 0.90;
+
     -webkit-text-stroke: 2px #d90057;
+
     text-shadow:
         3px 4px 0 #820242,
         6px 8px 8px rgba(250,170,11,0.45),
@@ -293,24 +378,31 @@ body {
 
 .num-crown {
     position: absolute;
+
     width: 70px;
     height: auto;
+
     left: 20px;
     bottom: 245px;
-    z-index: 3;
+
+    z-index: 4;
 }
 
 /* =====================================
-   TEDDY BELOW NUMBER ONE
+   TEDDY
 ===================================== */
 
 .teddy {
     position: absolute;
+
     width: 130px;
     height: auto;
+
     left: 95px;
     bottom: 0;
-    z-index: 5;
+
+    z-index: 6;
+
     animation: teddy-bounce 1s ease-in-out infinite;
     transform-origin: bottom center;
 }
@@ -398,60 +490,20 @@ body {
 }
 
 /* =====================================
-   CELEBRATE BUTTON
-===================================== */
-
-.celebrate-btn {
-    display: block;
-    width: fit-content;
-    max-width: 90%;
-    margin: 35px auto;
-    position: relative;
-    z-index: 6;
-    background: linear-gradient(135deg, #d82b04, #fd420e);
-    color: white;
-    text-decoration: none;
-    padding: 14px 35px;
-    border: 2px solid #f5b5ca;
-    border-radius: 40px;
-    font-size: 16px;
-    font-weight: bold;
-    text-align: center;
-    box-shadow: 0 5px 12px rgba(180,59,50,0.35);
-    animation: blink 1s infinite;
-}
-
-.celebrate-btn:hover {
-    background: linear-gradient(135deg, #c83f9d, #a92760);
-    box-shadow: 0 8px 18px rgba(243,3,31,0.5);
-}
-
-.celebrate-btn:active {
-    transform: scale(0.90);
-    box-shadow: 0 2px 5px rgba(180,50,100,0.3);
-}
-
-@keyframes blink {
-    0%, 100% {
-        opacity: 1;
-    }
-
-    50% {
-        opacity: 0.4;
-    }
-}
-
-/* =====================================
    SECOND PAGE - CELEBRATION
 ===================================== */
 
 .celebration-page {
+    width: 100%;
+    min-height: 100vh;
+
     background: hsl(110,18%,25%);
     background-image: none;
-    min-height: 100vh;
+
     display: flex;
     justify-content: center;
     align-items: center;
+
     overflow: hidden;
     position: relative;
     padding: 20px;
@@ -460,11 +512,17 @@ body {
 .celebration-card {
     position: relative;
     z-index: 2;
+
+    width: 100%;
+    max-width: 650px;
+
     background: rgb(243,225,225);
     border: 3px solid rgb(217,157,4);
     border-radius: 25px;
+
     padding: 35px;
     text-align: center;
+
     box-shadow: 0 0 25px rgb(190,46,70);
 }
 
@@ -482,6 +540,7 @@ body {
 .confetti span {
     position: absolute;
     top: -80px;
+
     font-size: 50px;
     animation: blast 4s linear infinite;
 }
@@ -554,14 +613,18 @@ body {
 
 .back-btn {
     display: inline-block;
+
     background: linear-gradient(135deg, #d82b04, #fd420e);
     color: white;
     text-decoration: none;
+
     padding: 14px 35px;
     border: 2px solid #f5b5ca;
     border-radius: 40px;
+
     font-size: 20px;
     font-weight: bold;
+
     box-shadow: 0 5px 12px rgba(180,59,50,0.35);
 }
 
@@ -572,7 +635,6 @@ body {
 
 .back-btn:active {
     transform: scale(0.90);
-    box-shadow: 0 2px 5px rgba(180,50,100,0.3);
 }
 
 /* =====================================
@@ -581,60 +643,64 @@ body {
 
 @media screen and (max-width: 600px) {
 
-    body {
+    body:not(.celebration-page) {
         width: 100%;
         min-height: 100vh;
-        margin: 0;
-        overflow-x: hidden;
         background-size: 100% 100%;
         background-position: top center;
         background-repeat: no-repeat;
     }
 
-    /* MAIN INVITATION */
+    /* MAIN FRAME CONTENT WIDTH */
 
     .invitation {
-        position: relative;
-        width: 100%;
-        max-width: 100%;
+        width: 78%;
+        max-width: 78%;
+        min-height: 100vh;
+
         margin: 0 auto;
-        padding: 0 18px 300px;
+        padding: 0 0 280px;
+
         display: flex;
         flex-direction: column;
         align-items: center;
         text-align: center;
-        gap: 0;
     }
 
     /* CURVED WELCOME TEXT */
 
     .invitation svg {
         width: 100%;
-        height: 115px;
+        height: 105px;
+
         margin-top: 0;
-        margin-bottom: -30px;
+        margin-bottom: -25px;
     }
 
     .welcome-curve textPath {
         font-size: 18px;
     }
 
-    /* MAIN HEADINGS */
+    /* HEADINGS */
 
     .invitation h1 {
-        font-size: 34px;
+        width: 100%;
+        font-size: clamp(25px, 7vw, 34px);
         line-height: 1.2;
         margin: 3px 0;
+        overflow-wrap: break-word;
     }
 
     .invitation h2 {
-        font-size: 30px;
+        width: 100%;
+        font-size: clamp(23px, 6.5vw, 30px);
         line-height: 1.2;
         margin: 3px 0;
     }
 
     .invitation h3 {
-        font-size: 25px;
+        width: 100%;
+        font-size: clamp(20px, 5.5vw, 25px);
         line-height: 1.2;
         margin: 3px 0;
     }
@@ -642,239 +708,245 @@ body {
     /* HEART LINE */
 
     .heart-line {
-        width: 90%;
+        width: 100%;
         margin: 12px auto;
     }
 
-    /* PARAGRAPH */
+    .heart-line span {
+        font-size: 25px;
+    }
+
+    /* PARAGRAPH - INSIDE FRAME */
 
     .para {
         width: 100%;
         max-width: 100%;
-        margin: 25px auto;
-        padding: 0 5px;
-        font-size: 17px;
+
+        margin: 20px auto;
+        padding: 0;
+
+        font-size: clamp(14px, 4vw, 17px);
         line-height: 1.5;
         font-weight: bold;
         text-align: center;
+
         overflow-wrap: break-word;
-        position: relative;
-        z-index: 4;
+        word-wrap: break-word;
     }
 
     /* SCHEDULE HEADING */
 
     .schedule-title {
         width: 100%;
+
+        margin: 15px auto 12px;
+
+        font-size: clamp(20px, 5.8vw, 25px);
         text-align: center;
-        font-size: 23px;
-        margin: 20px auto 15px;
-        position: relative;
-        z-index: 4;
     }
 
-    /* SCHEDULE BOX */
+    /* SCHEDULE BOX - INSIDE FRAME */
 
     .schedule {
-        position: relative;
-        z-index: 4;
         width: 100%;
         max-width: 100%;
+
         margin: 10px auto 20px;
-        padding: 15px 8px;
+        padding: 13px 8px;
+
         border: 2px dashed #d95ed7;
         border-radius: 12px;
+
         text-align: center;
     }
 
     .schedule p {
         width: 100%;
-        font-size: 16px;
-        line-height: 1.6;
+
         margin: 8px auto;
+
+        font-size: clamp(14px, 4vw, 17px);
+        line-height: 1.5;
         text-align: center;
+
         overflow-wrap: anywhere;
     }
 
-    /* CELEBRATE BUTTON */
+    /* BUTTON - INSIDE FRAME */
 
     .celebrate-btn {
         display: block;
-        width: fit-content;
-        max-width: 95%;
-        margin: 25px auto 35px;
-        padding: 13px 20px;
-        font-size: 15px;
+
+        width: 100%;
+        max-width: 100%;
+
+        margin: 22px auto 30px;
+        padding: 12px 8px;
+
+        font-size: clamp(13px, 3.8vw, 16px);
+        line-height: 1.4;
         text-align: center;
-        position: relative;
-        z-index: 7;
+
+        white-space: normal;
     }
 
-    /* CASTLE - TOP RIGHT */
+    /* CASTLE */
 
     .castle {
-        position: absolute;
-        top: 115px;
-        right: 2px;
-        width: 75px;
+        top: 100px;
+        right: -5px;
+
+        width: 65px;
         height: auto;
+
         opacity: 0.35;
-        z-index: 1;
     }
 
-    /* SITTING BABY - BOTTOM LEFT */
+    /* SITTING BABY */
 
     .baby {
-        position: absolute;
-        left: 2px;
+        left: 0;
         bottom: 12px;
-        width: 125px;
+
+        width: 115px;
         z-index: 5;
     }
 
     .baby > img:first-child {
-        display: block;
         width: 100%;
         height: auto;
     }
 
-    /* CROWN ON BABY */
-
     .baby .baby-crown {
-        position: absolute;
-        width: 48px;
+        width: 45px;
         height: auto;
-        top: -18px;
-        left: 38px;
-        z-index: 6;
+
+        top: -16px;
+        left: 35px;
     }
 
-    /* FLYING BABY - BOTTOM RIGHT */
+    /* FLYING BABY */
 
     .baby1 {
-        position: absolute;
-        right: 2px;
+        right: 0;
         bottom: 15px;
-        width: 125px;
+
+        width: 115px;
         z-index: 5;
     }
 
     .baby1 img {
-        display: block;
         width: 100%;
         height: auto;
     }
 
-    /* NUMBER ONE - BOTTOM LEFT */
+    /* NUMBER ONE */
 
     .number-one {
-        position: absolute;
         left: 0;
         bottom: 5px;
         z-index: 2;
     }
 
     .number-one span {
-        position: relative;
-        display: block;
-        font-size: 165px;
+        font-size: 150px;
         line-height: 1;
     }
 
-    /* CROWN ABOVE NUMBER */
+    /* CROWN ON NUMBER */
 
     .num-crown {
-        position: absolute;
-        width: 45px;
+        width: 42px;
         height: auto;
-        left: 10px;
-        bottom: 145px;
-        z-index: 4;
+
+        left: 8px;
+        bottom: 130px;
     }
 
-    /* TEDDY BESIDE NUMBER */
+    /* TEDDY */
 
     .teddy {
-        position: absolute;
-        width: 78px;
+        width: 75px;
         height: auto;
-        left: 55px;
+
+        left: 45px;
         bottom: 0;
-        z-index: 6;
     }
 
     /* STARS */
 
     .star {
-        font-size: 22px;
+        font-size: 20px;
     }
 
     .star1 {
         top: 5%;
-        left: 2%;
+        left: 1%;
     }
 
     .star2 {
         top: 3%;
-        right: 3%;
+        right: 1%;
     }
 
     .star3 {
         top: 65%;
-        left: 1%;
+        left: 0;
     }
 
     .star4 {
         bottom: 65%;
-        right: 2%;
+        right: 0;
     }
 
     .star5 {
         bottom: 80%;
-        left: 3%;
+        left: 2%;
     }
 
     /* BUTTERFLIES */
 
     .butterfly {
-        max-width: 42px;
-        z-index: 2;
+        max-width: 40px;
+        z-index: 3;
     }
 
     .bf1 {
         top: 12%;
         left: 0;
-        width: 45px;
+        width: 40px;
     }
 
     .bf2 {
         top: 70%;
         right: 0;
-        width: 42px;
+        width: 38px;
     }
-
-    /* HIDE EXTRA BUTTERFLIES ON SMALL SCREENS */
 
     .bf3,
     .bf4 {
         display: none;
     }
 
-    /* SECOND CELEBRATION PAGE */
+    /* SECOND PAGE */
 
     .celebration-page {
         width: 100%;
         min-height: 100vh;
+
         padding: 15px;
+
         display: flex;
         justify-content: center;
         align-items: center;
+
         overflow: hidden;
     }
 
     .celebration-card {
         width: 100%;
         max-width: 420px;
+
         padding: 25px 15px;
         text-align: center;
     }
@@ -898,5 +970,4 @@ body {
         font-size: 16px;
         padding: 12px 20px;
     }
-
 }
